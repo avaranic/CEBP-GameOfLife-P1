@@ -1,0 +1,10 @@
+/Users/andreivaranic/Desktop/GameOfLife-main/src/main/java/edu/univ/gameoflife/resources/Grid.java
+/Users/andreivaranic/Desktop/GameOfLife-main/src/main/java/edu/univ/gameoflife/model/Cell.java
+/Users/andreivaranic/Desktop/GameOfLife-main/src/main/java/edu/univ/gameoflife/Main.java
+/Users/andreivaranic/Desktop/GameOfLife-main/src/main/java/edu/univ/gameoflife/utils/RandomUtil.java
+/Users/andreivaranic/Desktop/GameOfLife-main/src/main/java/edu/univ/gameoflife/config/SimulationConfig.java
+/Users/andreivaranic/Desktop/GameOfLife-main/src/main/java/edu/univ/gameoflife/core/StatsCollector.java
+/Users/andreivaranic/Desktop/GameOfLife-main/src/main/java/edu/univ/gameoflife/core/SimulationManager.java
+/Users/andreivaranic/Desktop/GameOfLife-main/src/main/java/edu/univ/gameoflife/model/CellType.java
+/Users/andreivaranic/Desktop/GameOfLife-main/src/main/java/edu/univ/gameoflife/core/ConsoleMonitor.java
+/Users/andreivaranic/Desktop/GameOfLife-main/src/main/java/edu/univ/gameoflife/model/Position.java
